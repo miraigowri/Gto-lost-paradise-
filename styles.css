@@ -1,0 +1,26 @@
+h1{
+    color:rgb(226, 43, 104);
+}
+
+*{
+    background-color: rgb(75, 245, 160);
+}
+div{
+    line-height: 40px;
+
+}
+a{
+    color:black;
+}
+a:hover{
+    color:orange;
+}
+a:active{
+    color:red;
+}
+a:visited{
+    color:purple;
+}
+img{
+    filter:grayscale(100%)
+}
